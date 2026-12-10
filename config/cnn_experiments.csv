@@ -1,0 +1,24 @@
+experiment_id,description,stage,learning_rate,batch_size,dropout,channels,image_size,epochs,seed,reuse_from
+C0,Baseline,main,0.001,32,0.3,16-32-64,128,30,42,
+C1a,Lower learning rate,main,0.0001,32,0.3,16-32-64,128,30,42,
+C1b,Higher learning rate,main,0.01,32,0.3,16-32-64,128,30,42,
+C2a,Smaller batch,main,0.001,16,0.3,16-32-64,128,30,42,
+C2b,Larger batch,main,0.001,64,0.3,16-32-64,128,30,42,
+C3a,No dropout,main,0.001,32,0.0,16-32-64,128,30,42,
+C3b,Stronger dropout,main,0.001,32,0.5,16-32-64,128,30,42,
+C4a,Narrower network,main,0.001,32,0.3,8-16-32,128,30,42,
+C4b,Wider network,main,0.001,32,0.3,32-64-128,128,30,42,
+C5a,Lower resolution,main,0.001,32,0.3,16-32-64,64,30,42,
+C5b,Intermediate resolution,main,0.001,32,0.3,16-32-64,96,30,42,
+C6a,Learning rate and batch grid,main,0.0001,16,0.3,16-32-64,128,30,42,
+C6b,Learning rate and batch grid,main,0.0001,32,0.3,16-32-64,128,30,42,C1a
+C6c,Learning rate and batch grid,main,0.0001,64,0.3,16-32-64,128,30,42,
+C6d,Learning rate and batch grid,main,0.001,16,0.3,16-32-64,128,30,42,C2a
+C6e,Learning rate and batch grid,main,0.001,32,0.3,16-32-64,128,30,42,C0
+C6f,Learning rate and batch grid,main,0.001,64,0.3,16-32-64,128,30,42,C2b
+C6g,Learning rate and batch grid,main,0.01,16,0.3,16-32-64,128,30,42,
+C6h,Learning rate and batch grid,main,0.01,32,0.3,16-32-64,128,30,42,C1b
+C6i,Learning rate and batch grid,main,0.01,64,0.3,16-32-64,128,30,42,
+C7,Combined candidate,combined,,,,,,30,42,
+C8a,Selected configuration seed repeat,repeat,,,,,,30,43,
+C8b,Selected configuration seed repeat,repeat,,,,,,30,44,

@@ -1,0 +1,8 @@
+actual / predicted,apple,banana,bowl,coffee_mug,food_can,scissors,soda_can
+apple,122,0,0,0,0,0,0
+banana,8,122,1,4,0,11,0
+bowl,4,17,72,25,0,0,0
+coffee_mug,9,1,6,70,13,10,3
+food_can,0,0,1,1,154,0,7
+scissors,5,4,0,4,1,106,1
+soda_can,0,0,0,0,47,0,66

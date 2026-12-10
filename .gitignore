@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.DS_Store
+/runs/
+/data/washington_rgbd_7/
+*.pt
+*.joblib
+*.zip

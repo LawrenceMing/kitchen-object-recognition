@@ -1,0 +1,2 @@
+selected_experiment,seeds,n_seeds,val_accuracy_mean,val_accuracy_std,val_macro_f1_mean,val_macro_f1_std
+C7,42;43;44,3,0.9977653631284915,0.0011173184357541888,0.9977862079318266,0.0011733260149942358

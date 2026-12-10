@@ -1,0 +1,17 @@
+dataset_dir: data/washington_rgbd_7
+split_dir: data/splits
+seed: 42
+image_size: 64
+learning_rate: 0.0001
+batch_size: 16
+dropout: 0.3
+channels:
+- 32
+- 64
+- 128
+epochs: 30
+results_dir: results/cnn/experiments
+models_dir: models/cnn/experiments
+results_file: results/cnn/experiment_results.csv
+selected_experiment: C7
+selection_val_macro_f1: 0.998925518925519

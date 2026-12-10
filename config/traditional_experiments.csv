@@ -1,0 +1,24 @@
+experiment_id,description,nfeatures,contrastThreshold,vocabulary_size,normalisation,kernel,C,gamma,seed,reuse_from
+T0,Baseline,0,0.04,200,l1,rbf,1.0,22.646861,42,
+T1a,SIFT feature limit 25,25,0.04,200,l1,rbf,1.0,22.646861,42,
+T1b,SIFT feature limit 50,50,0.04,200,l1,rbf,1.0,22.646861,42,
+T2a,Lower contrast threshold,0,0.01,200,l1,rbf,1.0,22.646861,42,
+T2b,Higher contrast threshold,0,0.08,200,l1,rbf,1.0,22.646861,42,
+T3a,Smaller vocabulary,0,0.04,100,l1,rbf,1.0,22.646861,42,
+T3b,Larger vocabulary,0,0.04,400,l1,rbf,1.0,22.646861,42,
+T4,Linear kernel,0,0.04,200,l1,linear,1.0,22.646861,42,
+T5a,Lower C,0,0.04,200,l1,rbf,0.1,22.646861,42,
+T5b,Higher C,0,0.04,200,l1,rbf,10.0,22.646861,42,
+T6a,Lower gamma,0,0.04,200,l1,rbf,1.0,2.264686,42,
+T6b,Higher gamma,0,0.04,200,l1,rbf,1.0,226.468614,42,
+T7a,L2 histogram normalisation,0,0.04,200,l2,rbf,1.0,22.646861,42,
+T7b,Square-root L1 histogram mapping,0,0.04,200,sqrt_l1,rbf,1.0,22.646861,42,
+T8a,Joint C and gamma comparison,0,0.04,200,l1,rbf,0.1,2.264686,42,
+T8b,Joint C and gamma comparison,0,0.04,200,l1,rbf,0.1,22.646861,42,T5a
+T8c,Joint C and gamma comparison,0,0.04,200,l1,rbf,0.1,226.468614,42,
+T8d,Joint C and gamma comparison,0,0.04,200,l1,rbf,1.0,2.264686,42,T6a
+T8e,Joint C and gamma comparison,0,0.04,200,l1,rbf,1.0,22.646861,42,T0
+T8f,Joint C and gamma comparison,0,0.04,200,l1,rbf,1.0,226.468614,42,T6b
+T8g,Joint C and gamma comparison,0,0.04,200,l1,rbf,10.0,2.264686,42,
+T8h,Joint C and gamma comparison,0,0.04,200,l1,rbf,10.0,22.646861,42,T5b
+T8i,Joint C and gamma comparison,0,0.04,200,l1,rbf,10.0,226.468614,42,

@@ -1,0 +1,24 @@
+dataset_dir: data/washington_rgbd_7
+split_dir: data/splits
+results_file: runs/traditional/experiment_results.csv
+results_dir: runs/traditional/experiments
+models_dir: runs/traditional/models
+seed: 42
+
+sift:
+  nfeatures: 0
+  contrastThreshold: 0.04
+  edgeThreshold: 10
+  nOctaveLayers: 3
+  sigma: 1.6
+
+bovw:
+  vocabulary_size: 200
+  normalisation: l1
+  n_init: 3
+  max_iter: 100
+
+svm:
+  kernel: rbf
+  C: 1.0
+  gamma: 22.646861
