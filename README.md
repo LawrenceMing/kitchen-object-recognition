@@ -1,5 +1,7 @@
 # Kitchen Object Recognition
 
+This project was completed as coursework for COMP64301 (Cognitive Robotics and Computer Vision) at the University of Manchester.
+
 An experimental comparison of a SIFT visual vocabulary and a compact convolutional neural network for classifying seven household objects from RGB crops. Both pipelines use the same object-instance splits and report classification quality, CPU inference latency, and saved model size.
 
 ## Results
